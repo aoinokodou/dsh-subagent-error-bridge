@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Subagent error bridge",
+    "description": "Adds a fixed, redacted Chinese classification to native failure notifications for local subagents when their dispatch relationship can be verified. Unlinked failures are skipped; summaries are inherited with parent session history."
+  }
+}

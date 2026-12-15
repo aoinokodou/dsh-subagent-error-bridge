@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-subagent-error-bridge
+      name: dsh-subagent-error-bridge
+      config: {}
